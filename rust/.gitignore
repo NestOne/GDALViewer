@@ -1,0 +1,10 @@
+# Cargo 构建、发布及本地验证产物
+/target/
+/dist/
+
+# 复制到项目目录的可执行文件
+/NsRasterViewer
+/NsRasterViewer.exe
+
+# 准备测试样本使用的本地 Python 环境
+/.venv/
